@@ -15,11 +15,11 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 * ✱[Eigen 3.2.5](http://eigen.tuxfamily.org/index.php?title=Main_Page):线性代数矩阵运算库
 * ✱[sophus 0.9a](https://github.com/strasdat/Sophus):李代数运算库
 * ✱[suitesparse 4.4.5](http://faculty.cse.tamu.edu/davis/suitesparse.html):稀疏矩阵运算库
-* ✱[ceres-solver](http://ceres-solver.org/):非线性最小二乘求解库
+* ✱[ceres-solver 1.11.0rc2](http://ceres-solver.org/):非线性最小二乘求解库
 * ✱[gtest](https://github.com/google/googletest):自动化测试库
 * ✱[glog](https://github.com/google/glog):日志库
 * [pcl 1.7](http://www.pointclouds.org):三维点云处理库
-* [g2o](https://github.com/RainerKuemmerle/g2o):图优化
+* [g2o 2.6](https://github.com/RainerKuemmerle/g2o):图优化
 * [gtsam 3.2.1](https://collab.cc.gatech.edu/borg/gtsam):图优化
 * [TORO](http://www2.informatik.uni-freiburg.de/~stachnis/toro/html/main.html):图优化
 
