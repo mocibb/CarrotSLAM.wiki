@@ -23,5 +23,23 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 * gtsam:图优化
 * TORO:图优化
 
+## Q: 必要的模块*
+1. visual odometry 模块
+  * 输入：rgb+d
+  * 输出：相机相对于前一帧的位姿
+  * 该模块包括：feature detection和descriptor，vo的算法
+
+2. mapping 
+  * 输入：rgb+d
+  * 输出：点云地图
+
+3. graph optimization
+  * 输入：相机的位姿约束
+  * 输出：优化以后的位姿约束
+  * 该模块需要可以选择不同的优化方法，例如g2o，TORO等。
+
+4. loop closure 
+  * 输入：rgb+d 
+  * 输出：节点间的约束
 
 ## 可以参考libmv的设计 ---冯兵*
