@@ -11,7 +11,7 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 ## Q: 必要的类库
 其中✱是基础类库，不带✱是可选的类库。
 * ✱[CMake 3.3](www.cmake.org):项目编译链接
-* ✱[opencv 2.4.11(http://opencv.org/):图像视觉处理库
+* ✱[opencv 2.4.11(http://opencv.org/)]:图像视觉处理库
 * ✱[Eigen 3.2.5](http://eigen.tuxfamily.org/index.php?title=Main_Page):线性代数矩阵运算库
 * ✱[sophus 0.9a](https://github.com/strasdat/Sophus):李代数运算库
 * ✱[suitesparse 4.4.5](http://faculty.cse.tamu.edu/davis/suitesparse.html):稀疏矩阵运算库
