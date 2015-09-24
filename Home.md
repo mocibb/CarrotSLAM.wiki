@@ -13,5 +13,7 @@ CarrotSLAM希望方便SLAM的学习者和研究者来研究和比较最先进的
 * 模块化
 * 自动测试
 
+# 设计
+* [总体设计](Architecture)
 
 
