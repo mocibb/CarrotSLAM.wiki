@@ -19,7 +19,7 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 * ✱[gtest](https://github.com/google/googletest):自动化测试库
 * ✱[glog](https://github.com/google/glog):日志库
 * [pcl 1.7](http://www.pointclouds.org):三维点云处理库
-* [g2o 2.6](https://github.com/RainerKuemmerle/g2o):图优化
+* [g2o](https://github.com/RainerKuemmerle/g2o):图优化
 * [gtsam 3.2.1](https://collab.cc.gatech.edu/borg/gtsam):图优化
 * [TORO](http://www2.informatik.uni-freiburg.de/~stachnis/toro/html/main.html):图优化
 
