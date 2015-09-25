@@ -17,4 +17,4 @@ CarrotSLAM希望方便SLAM的学习者和研究者来研究和比较最先进的
 * [总体设计](Architecture)
 
 # 代码规范
-代码采用[google代码规范](http://wenku.baidu.com/link?url=H_5w8Kv040Luk9vngHhoesWctFkq_5vGk24BJ44x3rxhufViudUcXD9_NLxlyX3AyTVIuS9P6k7ywxDPF59HV3miaKo3shLUoMOvdvYxLuG&qq-pf-to=pcqq.group)。
+代码采用[google代码规范](http://zh-google-styleguide.readthedocs.org/en/latest/google-cpp-styleguide/)。
