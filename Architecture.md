@@ -54,3 +54,8 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 * 谈笑：基类+模板的方式，适应不同的数据结构，统一接口就行
 
 ## 可以参考libmv的设计 ---冯兵
+
+## VSLAM常用的测试集
+[tum](https://vision.in.tum.de/data/datasets/rgbd-dataset) 室内，有POSE真值
+[ICL-NUIM](http://www.doc.ic.ac.uk/~ahanda/VaFRIC/iclnuim.html) 室内，有POSE和MAP真值
+[KITTI VO](http://www.cvlibs.net/datasets/kitti/eval_odometry.php) 室外，有POSE真值
