@@ -30,10 +30,9 @@ git config --global user.email youremail
 git config --global  credential.helper  'cache --timeout 3600'
 ```
 * 从远程库克隆
-···
+```
 git clone https://github.com/mocibb/CarrotSLAM
-
-···
+```
 * 创建新的分支
 ```
 git checkout -b newbranch
