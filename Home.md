@@ -31,7 +31,8 @@ git config --global  credential.helper  'cache --timeout 3600'
 ```
 * 从远程库克隆
 ···
-git clone 
+git clone https://github.com/mocibb/CarrotSLAM
+
 ···
 * 创建新的分支
 ```
