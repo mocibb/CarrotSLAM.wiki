@@ -20,19 +20,19 @@ CarrotSLAM希望方便SLAM的学习者和研究者来研究和比较最先进的
 代码采用[google代码规范](http://zh-google-styleguide.readthedocs.org/en/latest/google-cpp-styleguide/)。
 
 #git使用
-*在本地设置姓名和邮箱
-'''
+* 在本地设置姓名和邮箱
+```
 git config --global user.name yourname
 git config --global user.email youremail
-'''
+```
 * 设置缓存等待时间
-'''
+```
 git config --global  credential.helper  'cache --timeout 3600'
-'''
+```
 * 创建新的分支
-'''
+```
 git checkout -b newbranch
-'''
+```
 * 跳转分支
 ```
 git checkout branchname
