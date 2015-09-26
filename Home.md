@@ -34,6 +34,6 @@ git config --global  credential.helper  'cache --timeout 3600'
 git checkout -b newbranch
 '''
 * 跳转分支
-'''
+```
 git checkout branchname
-'''
+```
