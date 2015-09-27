@@ -44,7 +44,7 @@ git checkout branchname
 * 从主repo更新分支
 ```
 git remote -v #确定是否建立了主repo的源
-git remote add https://github.com/mocibb/CarrotSLAM #如果只能够看到你自己的两个源（fetch和pull），则需要添加主repo
+git remote add upstream https://github.com/mocibb/CarrotSLAM #如果只能够看到你自己的两个源（fetch和pull），则需要添加主repo
 #合并分支
 git fetch upstream
 git merge upstream/dev
