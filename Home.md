@@ -49,3 +49,4 @@ git remote add upstream https://github.com/mocibb/CarrotSLAM #如果只能够看
 git fetch upstream
 git merge upstream/dev
 ```
+[git协同工作流程](http://www.ruanyifeng.com/blog/2015/08/git-use-process.html)
