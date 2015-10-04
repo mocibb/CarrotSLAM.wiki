@@ -27,6 +27,11 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 * [gtsam 3.2.1](https://collab.cc.gatech.edu/borg/gtsam):图优化
 * [TORO](http://www2.informatik.uni-freiburg.de/~stachnis/toro/html/main.html):图优化
 
+
+ubuntu下安装必要的包
+
+> sudo apt-get install libopencv-dev libboost-all-dev libgoogle-glog-dev libgtest-dev
+
 ## Q: 必要的模块
 1. visual odometry 模块
   * 输入：rgb+d
