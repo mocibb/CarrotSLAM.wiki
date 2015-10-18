@@ -32,6 +32,9 @@ ubuntu下安装必要的包
 
 > sudo apt-get install libopencv-dev libboost-all-dev libgoogle-glog-dev libgtest-dev
 
+在Linux下编译
+> ./build.sh 
+
 ## Q: 必要的模块
 1. visual odometry 模块
   * 输入：rgb+d
