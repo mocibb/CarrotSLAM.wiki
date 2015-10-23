@@ -30,7 +30,8 @@ A: 因为大部分SLAM算法是用C++开发的，所以开发语言选用C++11�
 
 ubuntu下安装必要的包
 
-> sudo apt-get install libopencv-dev libboost-all-dev libgoogle-glog-dev libgtest-dev
+> sudo apt-get install libopencv-dev libboost-all-dev libgoogle-glog-dev libgtest-dev libgflags-dev 
+libsuitesparse-dev
 
 在Linux下编译
 > ./build.sh 
